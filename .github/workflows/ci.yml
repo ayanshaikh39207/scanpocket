@@ -2,9 +2,9 @@ name: ScanPocket CI
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, feature/scanpocket ]
   pull_request:
-    branches: [ main ]
+    branches: [ main, feature/scanpocket ]
 
 jobs:
   analyze-test-and-build:
